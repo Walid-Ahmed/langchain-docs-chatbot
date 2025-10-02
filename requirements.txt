@@ -1,0 +1,8 @@
+python-dotenv
+openai>=1.0.0
+langchain>=0.2.7
+langchain-community>=0.2.7
+langchain-chroma>=0.1.0
+gradio>=4.0.0
+chromadb>=0.4.22
+tiktoken
